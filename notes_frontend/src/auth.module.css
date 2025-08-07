@@ -1,0 +1,48 @@
+.authContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.authForm {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 12px #e8effa88;
+  padding: 2.2rem 2.7rem;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.input {
+  margin-top: 0.3em;
+  width: 100%;
+  font-size: 1.1em;
+  border: 1px solid #dbe1ea;
+}
+
+.submitBtn {
+  margin-top: 1rem;
+  width: 100%;
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.toggleMode {
+  font-size: .98em;
+  color: var(--text-muted);
+  margin-top: 0.5em;
+}
+.link {
+  color: var(--color-primary);
+  font-weight: 500;
+  cursor: pointer;
+}
+.error {
+  color: #d7263d;
+  margin-bottom: -0.6em;
+  font-size: 0.98em;
+}
